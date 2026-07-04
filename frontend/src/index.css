@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #faf9f6;
+  overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.glass-header {
+  backdrop-filter: blur(12px);
+}
+
+.premium-shadow {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+}
+
+.ambient-card {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ambient-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.05);
+}
+
+.editorial-shadow {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+}
+
+.luxury-card-hover {
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.luxury-card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(115, 92, 0, 0.08);
+}
+
+.editorial-image {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.editorial-container:hover .editorial-image {
+  clip-path: inset(2% 2% 2% 2%);
+}
+
+.form-input-focus:focus {
+  border-color: #735c00;
+  outline: none;
+  box-shadow: 0 4px 10px rgba(115, 92, 0, 0.05);
+}
+
+.transition-soft {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #efeeeb;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #735c00;
+}
