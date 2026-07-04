@@ -9,7 +9,8 @@ connectDB();
 
 const app = express();
 
-app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
+const clientUrl = (process.env.CLIENT_URL || "http://localhost:5173").replace(/\/$/, "");
+app.use(cors({ origin: clientUrl }));
 app.use(express.json());
 
 app.use("/api/auth", authRoutes);
